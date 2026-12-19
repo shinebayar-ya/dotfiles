@@ -27,6 +27,19 @@
       "type": "registry",
     },
   },
+  "markdown_preview": {
+    // Font options:
+    // "font_family": "Source Sans 3",
+    // "font_family": "Inter",
+    // "font_family": "IBM Plex Sans",
+    "font_family": "Literata",
+    // "font_family": "Atkinson Hyperlegible",
+    "font_size": 19,
+    "heading_font_weight": 600,
+    "code_font_family": "JetBrains Mono",
+    "limit_content_width": true,
+    "max_width": 1000,
+  },
   "vim_mode": true,
   "relative_line_numbers": "enabled",
   "inlay_hints": {
